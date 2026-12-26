@@ -1,0 +1,6 @@
+*
+!/.gitignore
+!/data.enc
+!/docs/
+!/docs/.nojekyll
+!/docs/*.html
